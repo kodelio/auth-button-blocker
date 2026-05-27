@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Blocked sign-in button">
+  <rect x="4" y="4" width="120" height="120" rx="27" fill="#11533d"/>
+  <rect x="15" y="40" width="98" height="48" rx="13" fill="#ffffff"/>
+  <circle cx="36" cy="55" r="6.5" fill="#11533d"/>
+  <path d="M25 75c1-8.5 21-8.5 22 0" fill="#11533d"/>
+  <path d="M59 64h25m-8-9 9 9-9 9" fill="none" stroke="#11533d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="64" cy="64" r="51" fill="none" stroke="#d5473f" stroke-width="9"/>
+  <path d="M28 28l72 72" stroke="#ffffff" stroke-width="16" stroke-linecap="round"/>
+  <path d="M28 28l72 72" stroke="#d5473f" stroke-width="10" stroke-linecap="round"/>
+</svg>

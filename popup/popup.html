@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Auth Button Blocker</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" data-i18n="popup.eyebrow">Extension active</p>
+          <h1>Auth Button Blocker</h1>
+        </div>
+        <label class="switch" aria-label="Enable extension" data-i18n-aria-label="options.active">
+          <input id="enabledToggle" type="checkbox">
+          <span></span>
+        </label>
+      </header>
+
+      <section class="status-panel">
+        <div>
+          <span class="label" data-i18n="popup.currentSite">Current site</span>
+          <strong id="hostLabel">...</strong>
+        </div>
+        <div>
+          <span class="label" data-i18n="popup.removedButtons">Removed buttons</span>
+          <strong id="blockedCount">0</strong>
+        </div>
+      </section>
+
+      <section class="actions">
+        <button id="siteToggle" type="button">Allow this site</button>
+      </section>
+
+      <section class="mini-settings">
+        <span id="providerSummary">Active providers</span>
+      </section>
+
+      <footer>
+        <button id="optionsButton" type="button" class="link-button" data-i18n="popup.advancedOptions">Advanced options</button>
+      </footer>
+    </main>
+
+    <script src="../src/providers.js"></script>
+    <script src="../src/i18n.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

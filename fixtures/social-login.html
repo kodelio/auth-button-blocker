@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Auth Button Blocker test page</title>
+    <style>
+      body {
+        max-width: 760px;
+        margin: 48px auto;
+        padding: 0 20px;
+        color: #17201c;
+        font-family: Avenir Next, Segoe UI, sans-serif;
+      }
+
+      main {
+        display: grid;
+        gap: 16px;
+      }
+
+      .social-login {
+        display: grid;
+        gap: 12px;
+      }
+
+      button,
+      a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 42px;
+        padding: 0 16px;
+        border: 1px solid #ccd5cf;
+        border-radius: 8px;
+        color: #17201c;
+        background: #fff;
+        font-weight: 800;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Page de test</h1>
+      <section class="social-login">
+        <button type="button">Continue with Google</button>
+        <button type="button">Sign in with Apple</button>
+        <a href="https://facebook.com/login">Se connecter avec Facebook</a>
+        <button type="button">Continuer avec email</button>
+      </section>
+      <button type="button">Acheter maintenant</button>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-i18n="options.title">Options - Auth Button Blocker</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="page-header">
+        <div class="brand">
+          <img src="../icons/icon48.png" alt="" width="40" height="40">
+          <div>
+            <p class="eyebrow" data-i18n="options.eyebrow">Settings</p>
+            <h1>Auth Button Blocker</h1>
+          </div>
+        </div>
+
+        <label class="master-toggle">
+          <span data-i18n="options.active">Active</span>
+          <input id="enabled" type="checkbox">
+        </label>
+      </header>
+
+      <section class="quick-settings" aria-label="Preferences">
+        <label class="inline-control">
+          <span data-i18n="behavior.language">Language</span>
+          <select id="languageSelect"></select>
+        </label>
+      </section>
+
+      <section class="settings-block" id="providers">
+        <div class="section-title">
+          <h2 data-i18n="providers.title">Providers</h2>
+        </div>
+        <div id="providerList" class="provider-list primary-providers"></div>
+
+        <details class="more-providers">
+          <summary id="secondaryProviderSummary">Microsoft, GitHub + 11</summary>
+          <div id="secondaryProviderList" class="provider-list"></div>
+        </details>
+      </section>
+
+      <details class="settings-block disclosure" id="sites">
+        <summary>
+          <span data-i18n="sites.title">Allowed sites</span>
+          <span id="allowlistCount" class="count">0</span>
+        </summary>
+        <div class="disclosure-body">
+          <form id="siteForm" class="row-form">
+            <label>
+              <span data-i18n="form.domain">Domain</span>
+              <input id="sitePattern" type="text" placeholder="Example: example.com or *.example.com" data-i18n-placeholder="form.domainPlaceholder">
+            </label>
+            <button type="submit" data-i18n="form.add">Add</button>
+          </form>
+          <div id="allowlist" class="list"></div>
+        </div>
+      </details>
+
+      <details class="settings-block disclosure" id="rules">
+        <summary>
+          <span data-i18n="rules.title">Custom rules</span>
+          <span id="rulesCount" class="count">0</span>
+        </summary>
+        <div class="disclosure-body">
+          <form id="ruleForm" class="rule-form">
+            <label>
+              <span data-i18n="form.name">Name</span>
+              <input id="ruleName" type="text" placeholder="Example: custom button" data-i18n-placeholder="form.ruleNamePlaceholder">
+            </label>
+            <label class="rule-value">
+              <span data-i18n="form.cssSelector">CSS selector</span>
+              <input id="rulePattern" type="text" placeholder="Example: .login-google" data-i18n-placeholder="form.ruleValuePlaceholder">
+            </label>
+            <button type="submit" data-i18n="form.add">Add</button>
+          </form>
+          <div id="customRules" class="list"></div>
+        </div>
+      </details>
+
+      <footer class="footer">
+        <p id="saveStatus" role="status">Ready</p>
+        <button id="resetButton" type="button" class="secondary danger" data-i18n="options.reset">Reset</button>
+      </footer>
+    </main>
+
+    <script src="../src/providers.js"></script>
+    <script src="../src/i18n.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>
